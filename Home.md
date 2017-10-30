@@ -26,30 +26,30 @@ and if the user wants to combine A and C into one category and
 B and D into another category, the user can select 2 as the number of combinations.
 2 drop downs will appear in the for_combining_categories tabpanel.
 
-## More descriptions,
+## More descriptions
 
 ### fake_list 
 is a dummy list which contains 2 components.
 The first component is a vector of numbers from 1 to 50
-The second component is a vector of lower case letters",br(),
+The second component is a vector of lower case letters
 
 ### fake_matrix 
 is a dummy matrix of random numbers distributed Uniformly
-between 0 and 1,br(),
+between 0 and 1
 
 ### Fake vector 
-is a dummy vectpr of numbers from 1 to 10",br(),
+is a dummy vectpr of numbers from 1 to 10
 
 ### fake_mtcars 
 is a dataframe which selects the variables
 mpg, cyl, disp, gear from the mtcars data. The dashboard will not 
-present results for this data set.", br(),
+present results for this data set.
 
 ### new_iris 
 is a modification of the iris dataset.
 The variable is_setosa_flag is the response variable of interest.
 This is a binary variable indicating if the species is setosa.
-The dashboard will present results for this data.",br(),
+The dashboard will present results for this data.
 
 ### ucla_data
 is a dataset available online from the IDRE website.
